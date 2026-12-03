@@ -20,7 +20,7 @@
 | Domain | Focus |
 | :--- | :--- |
 | **◎ Intelligent Sensing** | Temperature-modulated MEMS gas sensor arrays, physics-informed deep learning, and long-term drift recovery.<br>*气体传感阵列、温度调制、物理引导深度学习与长期漂移恢复* |
-| **▧ Semiconductor Modeling** | Physical modeling, numerical computing, and statistical analysis.<br>*物理建模、数值计算与统计分析* |
+| **▧ Semiconductors & Physical Modeling** | Physical modeling, numerical computing, and statistical methods to study semiconductor manufacturing.<br>*半导体工艺与物理建模：研究如何用物理建模、数值计算与统计方法分析半导体制造过程。* |
 | **⌁ Clinical Machine Learning** | Longitudinal modeling of hemodialysis instability under strict temporal causality, PROBAST+AI auditability, and multicenter validation.<br>*血液透析血流动力学不稳定性纵向建模、时间因果边界、PROBAST+AI 溯源审计与多中心外部验证* |
 | **⠿ Microfluidic & Research Systems** | Droplet computer vision (YOLO / SAM), morphological metrology, collision-free path planning, and verifiable research software.<br>*数字微流控液滴视觉检测、形态分割、防冲突路径规划与可验证科研软件系统* |
 
