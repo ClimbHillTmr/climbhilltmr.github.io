@@ -75,6 +75,60 @@
         ],
         note: 'Protocol note: Evaluates statistical predictive information; physiological memory or causal effects are not inferred.'
       }
+    },
+    windowsRig: {
+      eyebrow: 'SELF-HOSTED MCP · WINDOWS TEST RIGS',
+      zh: {
+        title: 'windows-rig-mcp',
+        paragraphs: [
+          '面向 Windows 测试真机与实验室设备的自托管 Model Context Protocol (MCP) 网关，让 Codex 或 Claude Code 通过 Tailscale 私网安全查看真机状态、进程与文件。'
+        ],
+        bullets: [
+          '一键私网接入：提供 Setup-Host.cmd 与 Setup-Client.cmd 双击入口，自动完成环境准备、服务注册与连接验收。',
+          '三级权限与默认只读：默认以 Tier 1 只读模式启动（6 个只读工具）；Tier 2（13 个工具）与 Tier 3（16 个工具）按需显式授权。',
+          '会话感知与真机面板：host_status 报告会话 ID、交互桌面可见性、运行清单（PID/端口/模式）与打印机状态，并附带真机操作面板。'
+        ],
+        note: 'MIT 开源许可，提供带 SHA-256 校验摘要的 Windows 发布包（GitHub Releases）。'
+      },
+      en: {
+        title: 'windows-rig-mcp',
+        paragraphs: [
+          'A self-hosted Model Context Protocol (MCP) server for Windows test rigs and laboratory hosts, connecting Codex or Claude Code over Tailscale to inspect host status, processes, and files.'
+        ],
+        bullets: [
+          'One-click Tailscale setup: Double-click Setup-Host.cmd and Setup-Client.cmd to provision the host service, export connection records, and verify client connectivity.',
+          'Tiered permissions (read-only default): Launches in Tier 1 read-only mode (6 tools), with explicit opt-in for Tier 2 (13 tools) and Tier 3 (16 tools).',
+          'Session-aware diagnostics & operator panel: Reports interactive session visibility, runtime manifest (PID/port/mode), and health diagnostics alongside a native Windows control panel.'
+        ],
+        note: 'MIT licensed with signed SHA-256 Windows release bundles on GitHub Releases.'
+      }
+    },
+    mrh: {
+      eyebrow: 'PROBAST / PROBAST+AI · ZERO-DEPENDENCY CLI',
+      zh: {
+        title: 'Medical Research Harness (mrh)',
+        paragraphs: [
+          '仅依赖 Python 3.10+ 标准库的开源命令行工具与编程智能体技能（v0.2.0），面向临床预测模型研究中的方法学溯源与偏倚风险审计，适合医院及生物统计离线环境部署。'
+        ],
+        bullets: [
+          '确定性泄漏审计：基于本地元数据清单（rows.csv / folds.csv / fits.csv）检测患者跨划分重叠、时间前视泄漏与折外预处理拟合。',
+          '计划与执行对账：对比研究协议预注册的拟合权限与运行时执行日志，防止选择性汇报失败或阴性实验。',
+          '静态代码与文献证据：提供只读多语言静态代码检查与坐标锁定的 JATS XML 证据索引，保留不可绕过的人工科学审查边界。'
+        ],
+        note: '隐私与边界声明：仅处理本地行级元数据清单与 SHA-256 摘要，不读取原始患者特征表；通过软件卫生检查不代表临床有效性审批。'
+      },
+      en: {
+        title: 'Medical Research Harness (mrh)',
+        paragraphs: [
+          'An open-source, zero-dependency Python 3.10+ CLI toolkit and coding-agent skill (v0.2.0) for methodological provenance and PROBAST / PROBAST+AI risk-of-bias auditing in air-gapped clinical and biostatistics environments.'
+        ],
+        bullets: [
+          'Deterministic leakage auditing: Inspects local metadata manifests (rows.csv, folds.csv, fits.csv) for patient-level overlap, temporal lookahead, and out-of-fold preprocessing leakage.',
+          'Planned-vs.-executed reconciliation: Reconciles pre-execution protocol permissions against runtime logs and multi-run registries to prevent selective reporting.',
+          'Static inspection & JATS XML indexing: Includes read-only multi-language static code auditing and coordinate-locked JATS XML evidence indexing with non-bypassable human-in-the-loop gates.'
+        ],
+        note: 'Privacy & epistemic boundary: Operates strictly on local metadata manifests and SHA-256 digests without ingesting raw patient feature tables; software hygiene never substitutes for clinical validity approval.'
+      }
     }
   };
 
@@ -420,6 +474,15 @@
       { rootMargin: '-15% 0px -65% 0px' }
     );
     $$('main section[id]').forEach((section) => observer.observe(section));
+  }
+
+  const siteHeader = $('.site-header');
+  if (siteHeader) {
+    const syncHeaderShadow = () => {
+      siteHeader.classList.toggle('scrolled', window.scrollY > 12);
+    };
+    window.addEventListener('scroll', syncHeaderShadow, { passive: true });
+    syncHeaderShadow();
   }
 
   setLanguage(language);
