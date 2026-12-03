@@ -109,10 +109,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://climbhilltmr.github.io/">
   <link rel="icon" type="image/png" href="brand-mark.png">
-  <link rel="stylesheet" href="styles.css?v=shoreline">
+  <link rel="stylesheet" href="styles.css?v=shoreline-3">
   <script src="citations.js" defer></script>
-  <script src="app.js?v=separate-navigation" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Qi Guo","url":"https://climbhilltmr.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":"Southern University of Science and Technology"},"sameAs":["https://github.com/ClimbHillTmr"],"knowsAbout":["Machine Learning","Gas Sensing","Semiconductor Process Modeling","Clinical Data Science","Digital Microfluidics"]}</script>
+  <script src="app.js?v=2026-12" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Qi Guo","url":"https://climbhilltmr.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":"Southern University of Science and Technology"},"sameAs":["https://github.com/ClimbHillTmr"],"knowsAbout":["Machine Learning","Gas Sensing","Nanoimprint Lithography","Semiconductor Process Modeling","Dry Etching Optimization","Clinical Data Science","PROBAST+AI","Digital Microfluidics","Model Context Protocol"]}</script>
 </head>
 <body>
 <a class="skip" href="#main" data-zh="跳至主要内容" data-en="Skip to main content">跳至主要内容</a>
@@ -277,7 +277,12 @@
           <span class="item-index">02</span>
         </div>
         <h3 data-zh="半导体工艺与物理建模" data-en="Semiconductors &amp; physical modeling">半导体工艺与物理建模</h3>
-        <p data-zh="研究如何用物理建模、数值计算与统计方法分析半导体制造过程。" data-en="I use physical models, numerical computing, and statistical methods to study semiconductor manufacturing.">研究如何用物理建模、数值计算与统计方法分析半导体制造过程。</p>
+        <p data-zh="研究如何用物理建模、数值计算与统计方法分析半导体制造过程，聚焦喷墨 UV-NIL（薄膜润滑建模、版图驱动液滴配方生成 DRG、压电喷头微滴控制）与干法刻蚀物理引导优化。" data-en="Studying semiconductor manufacturing via physical modeling, numerical computing, and statistical methods—spanning inkjet UV-NIL (lubrication PDEs, layout-driven drop recipe generation, printhead droplet control) and physics-informed dry-etching optimization.">研究如何用物理建模、数值计算与统计方法分析半导体制造过程，聚焦喷墨 UV-NIL（薄膜润滑建模、版图驱动液滴配方生成 DRG、压电喷头微滴控制）与干法刻蚀物理引导优化。</p>
+        <div class="tags">
+          <span>UV-NIL / DRG</span>
+          <span>Numerical modeling</span>
+          <span>Bayesian optimization</span>
+        </div>
       </article>
 
       <article class="research-item">
@@ -481,9 +486,13 @@
   <section id="experience" class="wrap section">
     <div class="section-top">
       <div>
+        <p class="eyebrow">03 / PROJECT EXPERIENCE</p>
         <h2 data-zh="项目经历" data-en="Project Experience">项目经历</h2>
       </div>
-      <a class="text-link pill-link" href="#projects" data-zh="浏览开源库" data-en="Browse Open-Source Libraries">浏览开源库</a>
+      <a class="text-link pill-link" href="#projects">
+        <span data-zh="浏览开源工具与库" data-en="Browse Open-Source Tools">浏览开源工具与库</span>
+        <span aria-hidden="true">↓</span>
+      </a>
     </div>
 
     <h3 id="engineering-projects" class="project-group-title" data-zh="工程项目" data-en="Engineering Projects">工程项目</h3>
@@ -491,10 +500,10 @@
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="研发中" data-en="In development">研发中</span>
+            <span class="project-status" data-zh="研发中" data-en="In development">研发中</span>
+            <span class="project-role-pill" data-zh="控制软件与算法研发" data-en="Control software &amp; algorithms">控制软件与算法研发</span>
           </div>
           <h4 data-zh="半导体设备软件研发" data-en="Semiconductor Equipment Software">半导体设备软件研发</h4>
-          <strong class="project-role" data-zh="控制软件与算法研发" data-en="Control software and algorithm development">控制软件与算法研发</strong>
           <p data-zh="参与设备软件设计与系统集成，负责控制软件和算法开发。" data-en="Contributed to equipment software design and systems integration through control software and algorithm development.">参与设备软件设计与系统集成，负责控制软件和算法开发。</p>
         </div>
       </article>
@@ -502,14 +511,15 @@
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="首期软件已交付" data-en="First software phase delivered">首期软件已交付</span>
+            <span class="project-status" data-zh="首期软件已交付" data-en="Phase 1 delivered">首期软件已交付</span>
+            <span class="project-role-pill" data-zh="软件与算法团队负责人" data-en="Software &amp; algorithms lead">软件与算法团队负责人</span>
           </div>
           <h4 data-zh="液滴微流控芯片实验平台" data-en="Droplet Microfluidic Chip Platform">液滴微流控芯片实验平台</h4>
-          <strong class="project-role" data-zh="软件与算法团队负责人" data-en="Software and algorithms lead">软件与算法团队负责人</strong>
           <p data-zh="把实验流程转化为控制逻辑和数据规范，开发液滴识别、跟踪和路径规划，集成 YOLO 检测、SAM 分割及前端操作。" data-en="Translated lab workflows into control logic and data standards. Developed droplet tracking and route planning, and integrated YOLO detection and SAM segmentation into the interface.">把实验流程转化为控制逻辑和数据规范，开发液滴识别、跟踪和路径规划，集成 YOLO 检测、SAM 分割及前端操作。</p>
           <div class="project-actions">
             <button type="button" class="project-link" data-project="droplet">
               <span data-zh="查看项目实现" data-en="See implementation">查看项目实现</span>
+              <span aria-hidden="true">→</span>
             </button>
           </div>
         </div>
@@ -518,10 +528,10 @@
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="已上线" data-en="Launched">已上线</span>
+            <span class="project-status" data-zh="已上线" data-en="Launched">已上线</span>
+            <span class="project-role-pill" data-zh="项目负责人" data-en="Project lead">项目负责人</span>
           </div>
           <h4 data-zh="家庭健康管理平台" data-en="Home Health Management Platform">家庭健康管理平台</h4>
-          <strong class="project-role" data-zh="项目负责人" data-en="Project lead">项目负责人</strong>
           <p data-zh="与医疗团队定义健康指标、病史和个人目标的管理流程，设计设备与多源健康数据接入。平台随配套硬件上线。" data-en="Worked with medical teams to define workflows for health metrics, medical history, and personal goals. Designed data intake from connected devices and other sources. The platform launched with its companion hardware.">与医疗团队定义健康指标、病史和个人目标的管理流程，设计设备与多源健康数据接入。平台随配套硬件上线。</p>
         </div>
       </article>
@@ -529,24 +539,24 @@
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="已部署" data-en="Deployed">已部署</span>
+            <span class="project-status" data-zh="已部署" data-en="Deployed">已部署</span>
+            <span class="project-role-pill" data-zh="软件与算法团队负责人" data-en="Software &amp; algorithms lead">软件与算法团队负责人</span>
           </div>
           <h4 data-zh="血液透析临床管理系统" data-en="Hemodialysis Management System">血液透析临床管理系统</h4>
-          <strong class="project-role" data-zh="软件与算法团队负责人" data-en="Software and algorithms lead">软件与算法团队负责人</strong>
           <p data-zh="和医师一起把临床需求转化为透析参数记录与监测功能，开发并集成并发症风险预测，为风险评估提供辅助信息。" data-en="Worked with physicians to turn clinical needs into tools for recording and monitoring dialysis parameters. Developed and integrated complication risk models to support risk assessment.">和医师一起把临床需求转化为透析参数记录与监测功能，开发并集成并发症风险预测，为风险评估提供辅助信息。</p>
         </div>
       </article>
     </div>
 
     <h3 id="research-projects" class="project-group-title" data-zh="研究项目" data-en="Research Projects">研究项目</h3>
-    <div class="project-grid" aria-labelledby="research-projects">
+    <div class="project-grid project-grid-3" aria-labelledby="research-projects">
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="研究与软件工具" data-en="Research and software tools">研究与软件工具</span>
+            <span class="project-status neutral" data-zh="研究与软件工具" data-en="Research &amp; tools">研究与软件工具</span>
+            <span class="project-role-pill" data-zh="数据处理与算法研究" data-en="Data &amp; algorithms">数据处理与算法研究</span>
           </div>
           <h4 data-zh="电子鼻与 MEMS 气体传感器分析" data-en="Electronic Nose and MEMS Gas Sensor Analysis">电子鼻与 MEMS 气体传感器分析</h4>
-          <strong class="project-role" data-zh="数据处理与算法研究" data-en="Data processing and algorithm research">数据处理与算法研究</strong>
           <p data-zh="建立从原始传感器文件到统一数据集的质控与建模流程，开发气体分类和浓度预测工具，用按天和批次划分检验漂移与跨批次泛化。" data-en="Built a pipeline to standardize and check raw sensor data, developed gas classification and concentration prediction tools, and used day- and batch-based splits to study drift and generalization.">建立从原始传感器文件到统一数据集的质控与建模流程，开发气体分类和浓度预测工具，用按天和批次划分检验漂移与跨批次泛化。</p>
         </div>
       </article>
@@ -554,10 +564,10 @@
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="研究原型" data-en="Research prototype">研究原型</span>
+            <span class="project-status neutral" data-zh="研究原型" data-en="Research prototype">研究原型</span>
+            <span class="project-role-pill" data-zh="数值建模与算法开发" data-en="Numerical modeling">数值建模与算法开发</span>
           </div>
           <h4 data-zh="半导体工艺建模与优化" data-en="Semiconductor Process Modeling and Optimization">半导体工艺建模与优化</h4>
-          <strong class="project-role" data-zh="数值建模与算法开发" data-en="Numerical modeling and algorithm development">数值建模与算法开发</strong>
           <p data-zh="研究纳米压印光刻（NIL）的数值建模与优化方法，开发用于工艺分析的研究原型。" data-en="Developed research prototypes to study numerical modeling and optimization for nanoimprint lithography (NIL).">研究纳米压印光刻（NIL）的数值建模与优化方法，开发用于工艺分析的研究原型。</p>
         </div>
       </article>
@@ -565,14 +575,15 @@
       <article class="project cv-project">
         <div class="project-copy">
           <div class="project-meta">
-            <span data-zh="在研课题" data-en="Ongoing research">在研课题</span>
+            <span class="project-status neutral" data-zh="在研课题" data-en="Ongoing research">在研课题</span>
+            <span class="project-role-pill" data-zh="纵向临床建模" data-en="Longitudinal modeling">纵向临床建模</span>
           </div>
           <h4 data-zh="透析血流动力学不稳定性研究" data-en="Hemodialysis Instability Modeling">透析血流动力学不稳定性研究</h4>
-          <strong class="project-role" data-zh="纵向临床建模" data-en="Longitudinal clinical modeling">纵向临床建模</strong>
           <p data-zh="评估既往已完成透析序列能否在当次治疗前的基线信息之外，增进对后续血流动力学不稳定性的预测。" data-en="Evaluates whether completed dialysis sessions improve prediction of subsequent hemodynamic instability beyond the baseline information available before treatment.">评估既往已完成透析序列能否在当次治疗前的基线信息之外，增进对后续血流动力学不稳定性的预测。</p>
           <div class="project-actions">
             <button type="button" class="project-link" data-project="him">
               <span data-zh="查看研究设计" data-en="See study design">查看研究设计</span>
+              <span aria-hidden="true">→</span>
             </button>
           </div>
         </div>
@@ -583,34 +594,120 @@
 
   <section id="projects" class="wrap section">
     <div class="section-top">
-      <h2 data-zh="开源工具与库" data-en="Open-Source Tools &amp; Libraries">开源工具与库</h2>
+      <div>
+        <p class="eyebrow">04 / OPEN-SOURCE TOOLS &amp; LIBRARIES</p>
+        <h2 data-zh="开源工具与库" data-en="Open-Source Tools &amp; Libraries">开源工具与库</h2>
+      </div>
       <a class="text-link pill-link" href="https://github.com/ClimbHillTmr?tab=repositories" target="_blank" rel="noopener noreferrer">
-        <span data-zh="浏览 GitHub 仓库" data-en="Browse GitHub repositories">浏览 GitHub 仓库</span>
+        <span data-zh="浏览全部 GitHub 仓库" data-en="Browse all GitHub repositories">浏览全部 GitHub 仓库</span>
+        <span aria-hidden="true">↗</span>
       </a>
     </div>
     <div class="project-grid">
       <article class="project">
         <div class="project-visual gateway" aria-hidden="true">
-          <span class="terminal-label">ClimbHillTmr / rig-gateway</span>
-          <div class="gateway-flow">
-            <span>AGENT</span><i>↔</i><span>MCP</span><i>↔</i><span>RIG</span>
+          <div class="visual-top-row">
+            <span class="terminal-label">ClimbHillTmr / windows-rig-mcp</span>
+            <span class="visual-pill">TIER 1 READ-ONLY</span>
           </div>
-          <span class="visual-detail">AUDITABLE REMOTE WORKFLOWS</span>
+          <div class="gateway-flow">
+            <span>CODEX / CLAUDE</span><i>↔</i><span>TAILSCALE MCP</span><i>↔</i><span>WIN RIG</span>
+          </div>
+          <span class="visual-detail">ONE-CLICK HOST SETUP · OPERATOR PANEL · RUNTIME MANIFEST</span>
         </div>
         <div class="project-copy">
           <div class="project-meta">
-            <span class="project-status" data-zh="开源基础设施" data-en="Open-source infrastructure">开源基础设施</span>
-            <span class="repo-slug">github.com/ClimbHillTmr/rig-gateway</span>
+            <span class="project-status" data-zh="活跃维护 · MIT" data-en="Active · MIT">活跃维护 · MIT</span>
+            <span class="repo-slug">ClimbHillTmr/windows-rig-mcp</span>
           </div>
-          <h3>rig-gateway</h3>
-          <p data-zh="面向远程科研工作站与实验设备的自托管 MCP 网关，提供分级权限控制、沙箱执行与完整可审计的远程研究工作流。" data-en="A self-hosted MCP gateway for remote research workstations and experimental rigs, offering tiered capability control and auditable workflows.">面向远程科研工作站与实验设备的自托管 MCP 网关，提供分级权限控制、沙箱执行与完整可审计的远程研究工作流。</p>
+          <h3>windows-rig-mcp</h3>
+          <p data-zh="面向 Windows 测试真机与实验设备的自托管 MCP 服务。通过 Tailscale 私网一键接入 Codex 或 Claude Code，默认以 Tier 1 只读启动，内置三级权限体系、会话感知健康诊断、运行清单与桌面操作面板。" data-en="Self-hosted MCP server for Windows test rigs over Tailscale. Connects Codex or Claude Code via one-click host/client setup with a read-only Tier 1 default, Tier 1–3 permissions, session-aware health diagnostics, runtime manifests, and an operator panel.">面向 Windows 测试真机与实验设备的自托管 MCP 服务。通过 Tailscale 私网一键接入 Codex 或 Claude Code，默认以 Tier 1 只读启动，内置三级权限体系、会话感知健康诊断、运行清单与桌面操作面板。</p>
           <div class="tags">
             <span>Python</span>
-            <span>Model Context Protocol</span>
-            <span>Research engineering</span>
+            <span>MCP</span>
+            <span>Tailscale</span>
+            <span>Codex / Claude Code</span>
           </div>
-          <div class="project-actions">
-            <a class="project-link" href="https://github.com/ClimbHillTmr/rig-gateway" target="_blank" rel="noopener noreferrer">
+          <div class="project-actions project-actions-row">
+            <a class="project-link" href="https://github.com/ClimbHillTmr/windows-rig-mcp" target="_blank" rel="noopener noreferrer">
+              <span data-zh="GitHub 仓库" data-en="GitHub repo">GitHub 仓库</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="project-link subtle" href="https://github.com/ClimbHillTmr/windows-rig-mcp/releases/latest" target="_blank" rel="noopener noreferrer">
+              <span data-zh="Windows 发布包" data-en="Latest release">Windows 发布包</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="project-link subtle" data-project="windowsRig">
+              <span data-zh="架构亮点" data-en="Architecture">架构亮点</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-visual harness" aria-hidden="true">
+          <div class="visual-top-row">
+            <span class="terminal-label">medical-research-harness · v0.2.0</span>
+            <span class="visual-pill">ZERO DEPENDENCY</span>
+          </div>
+          <div class="gateway-flow">
+            <span>PROTOCOL</span><i>→</i><span>MANIFEST AUDIT</span><i>→</i><span>JATS XML</span>
+          </div>
+          <span class="visual-detail">PROBAST / PROBAST+AI · LEAKAGE CHECKS · FIT RECONCILIATION</span>
+        </div>
+        <div class="project-copy">
+          <div class="project-meta">
+            <span class="project-status" data-zh="v0.2.0 · MIT" data-en="v0.2.0 · MIT">v0.2.0 · MIT</span>
+            <span class="repo-slug">Helper_for_Assessing_Risk_of_Bias_PROBAST</span>
+          </div>
+          <h3 data-zh="Medical Research Harness（临床研究方法学审计套件）" data-en="Medical Research Harness (PROBAST+AI Audit CLI)">Medical Research Harness（临床研究方法学审计套件）</h3>
+          <p data-zh="仅依赖 Python 3.10+ 标准库的开源命令行工具（mrh）与编程智能体技能，面向临床预测研究中的 PROBAST / PROBAST+AI 偏倚风险与方法学溯源审计：支持协议锁定、患者级划分与时间前视泄漏检测、计划与执行拟合对账、只读静态代码检查及 JATS XML 证据索引。" data-en="Zero-dependency Python 3.10+ CLI toolkit (mrh) and coding-agent skill for PROBAST / PROBAST+AI provenance auditing in clinical prediction research: protocol locking, deterministic cohort/fold leakage checks, planned-vs.-executed fit reconciliation, static code inspection, and coordinate-locked JATS XML indexing.">仅依赖 Python 3.10+ 标准库的开源命令行工具（mrh）与编程智能体技能，面向临床预测研究中的 PROBAST / PROBAST+AI 偏倚风险与方法学溯源审计：支持协议锁定、患者级划分与时间前视泄漏检测、计划与执行拟合对账、只读静态代码检查及 JATS XML 证据索引。</p>
+          <div class="tags">
+            <span>Python Stdlib</span>
+            <span>PROBAST+AI</span>
+            <span>Clinical ML</span>
+            <span>Agent Skill</span>
+          </div>
+          <div class="project-actions project-actions-row">
+            <a class="project-link" href="https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST" target="_blank" rel="noopener noreferrer">
+              <span data-zh="GitHub 仓库" data-en="GitHub repo">GitHub 仓库</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="project-link subtle" data-project="mrh">
+              <span data-zh="核心能力" data-en="Capabilities">核心能力</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project project-wide">
+        <div class="project-visual hermes" aria-hidden="true">
+          <div class="visual-top-row">
+            <span class="terminal-label">ClimbHillTmr / dot-hermes-control</span>
+            <span class="visual-pill">AGENT SKILL · SPEC</span>
+          </div>
+          <div class="gateway-flow">
+            <span>DOT</span><i>↔</i><span>AUTHORIZED BRIDGE</span><i>↔</i><span>HERMES</span>
+          </div>
+          <span class="visual-detail">STABLE REQUEST IDS · COMMIT INTENT · ARTIFACT VERIFICATION</span>
+        </div>
+        <div class="project-copy">
+          <div class="project-meta">
+            <span class="project-status neutral" data-zh="智能体技能与接口规范" data-en="Agent skill &amp; interface spec">智能体技能与接口规范</span>
+            <span class="repo-slug">ClimbHillTmr/dot-hermes-control</span>
+          </div>
+          <h3>dot-hermes-control</h3>
+          <p data-zh="面向已授权服务器任务环境的协作控制技能与桥接接口规范：定义稳定请求 ID、先落盘提交意图、终态产物核对、普通问题转交及项目元数据边界，帮助智能体在断线与重复派单场景下保持可审计的任务协作。" data-en="Agent skill and reference bridge interface specification for collaborating with Hermes through an authorized server task environment—defining stable request IDs, persisted commit intent, terminal artifact verification, and strict permission boundaries.">面向已授权服务器任务环境的协作控制技能与桥接接口规范：定义稳定请求 ID、先落盘提交意图、终态产物核对、普通问题转交及项目元数据边界，帮助智能体在断线与重复派单场景下保持可审计的任务协作。</p>
+          <div class="tags">
+            <span>Agent Skill</span>
+            <span>Bridge Spec</span>
+            <span>Task Orchestration</span>
+            <span>Auditability</span>
+          </div>
+          <div class="project-actions project-actions-row">
+            <a class="project-link" href="https://github.com/ClimbHillTmr/dot-hermes-control" target="_blank" rel="noopener noreferrer">
               <span data-zh="访问 GitHub 仓库" data-en="View GitHub repository">访问 GitHub 仓库</span>
               <span aria-hidden="true">↗</span>
             </a>
@@ -618,12 +715,206 @@
         </div>
       </article>
     </div>
+
+    <div id="private-rd" class="private-rd">
+      <div class="private-rd-head">
+        <div>
+          <p class="eyebrow">PRIVATE / 私有研发项目</p>
+          <h3 class="private-rd-title" data-zh="喷墨 UV-NIL 全栈研发与半导体刻蚀优化" data-en="Inkjet UV-NIL Full-Stack R&amp;D &amp; Semiconductor Etching">喷墨 UV-NIL 全栈研发与半导体刻蚀优化</h3>
+          <p class="private-rd-note" data-zh="以下项目目前位于 GitHub 私有仓库（暂不提供公开代码链接），在此集中呈现定位、技术栈、核心方法与当前真实进展。如需技术交流或合作演示，欢迎邮件联系。" data-en="These repositories are currently private on GitHub (no public links). Below is an overview of their positioning, stack, core methods, and current verification status. Reach out via email for technical discussion or demos.">以下项目目前位于 GitHub 私有仓库（暂不提供公开代码链接），在此集中呈现定位、技术栈、核心方法与当前真实进展。如需技术交流或合作演示，欢迎邮件联系。</p>
+        </div>
+        <a class="text-link pill-link" href="mailto:qig@muse.ai?subject=Technical%20Inquiry%20-%20NIL%20%2F%20Semiconductor%20R%26D">
+          <span data-zh="邮件交流 (qig@muse.ai)" data-en="Email to discuss (qig@muse.ai)">邮件交流 (qig@muse.ai)</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <h4 class="project-group-title" data-zh="喷墨 UV-NIL 全栈体系（6 个私有仓库）" data-en="Inkjet UV-NIL Full-Stack (6 Private Repositories)">喷墨 UV-NIL 全栈体系（6 个私有仓库）</h4>
+      <div class="private-grid">
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="NIL 物理底座" data-en="NIL Physics">NIL 物理底座</span></span>
+            <span class="repo-slug">NIL-Fixed-Grid-Process-Optimization</span>
+          </div>
+          <h5 data-zh="约化薄膜润滑求解与固定点阵离散配方优化" data-en="Reduced Lubrication PDE Solver &amp; Fixed-Grid Recipe Optimization">约化薄膜润滑求解与固定点阵离散配方优化</h5>
+          <p data-zh="Fail-closed 约化薄膜润滑 PDE 求解器，正向“固定菱形点阵离散配方优化”路线演进，用于支撑喷墨纳米压印的物理约束建模。" data-en="A fail-closed reduced thin-film lubrication PDE solver transitioning toward discrete droplet-recipe optimization on fixed diamond grids for inkjet UV-NIL.">Fail-closed 约化薄膜润滑 PDE 求解器，正向“固定菱形点阵离散配方优化”路线演进，用于支撑喷墨纳米压印的物理约束建模。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Lubrication PDE</span>
+            <span>Fixed-Grid Opt</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="旧约化物理基线已冻结复审通过（214 项测试通过）；固定点阵离散路线进入设备参数标定与实现阶段。" data-en="Reduced-order baseline verified (214 tests passed); fixed-grid formulation awaiting hardware parameter calibration.">旧约化物理基线已冻结复审通过（214 项测试通过）；固定点阵离散路线进入设备参数标定与实现阶段。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20NIL-Fixed-Grid-Process-Optimization">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="NIL 版图底座" data-en="NIL Layout">NIL 版图底座</span></span>
+            <span class="repo-slug">NIL-Synth</span>
+          </div>
+          <h5 data-zh="工业版图工艺限定计算几何迁移与案例库" data-en="LithoBench-Based NIL Computational Geometry Protocol">工业版图工艺限定计算几何迁移与案例库</h5>
+          <p data-zh="基于 LithoBench 工业版图构建工艺限定的 NIL 计算几何迁移协议与标准案例库，打通真实集成电路版图到液滴配方基准的数据链路。" data-en="Process-constrained computational geometry transfer protocol and benchmark suite built on LithoBench industrial layouts for NIL.">基于 LithoBench 工业版图构建工艺限定的 NIL 计算几何迁移协议与标准案例库，打通真实集成电路版图到液滴配方基准的数据链路。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>LithoBench / GDSII</span>
+            <span>Computational Geometry</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="已完成 54.5 万版图文件全量审计与 18 例先导案例回归通过，当前推进坐标配准与去外框处理。" data-en="545k layout files audited and 18 pilot cases passing regression; advancing coordinate registration and frame removal.">已完成 54.5 万版图文件全量审计与 18 例先导案例回归通过，当前推进坐标配准与去外框处理。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20NIL-Synth">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="NIL 配方原型" data-en="NIL DRG Prototype">NIL 配方原型</span></span>
+            <span class="repo-slug">nil-gds-drg-v3</span>
+          </div>
+          <h5 data-zh="GDSII 驱动降阶液滴配方生成（DRG）服务原型" data-en="GDSII-Driven Drop Recipe Generation (DRG) FastAPI Prototype">GDSII 驱动降阶液滴配方生成（DRG）服务原型</h5>
+          <p data-zh="上游 GDSII 版图驱动的降阶液滴配方生成（DRG）与物理代理审计 FastAPI 原型，提供可复现的离线配方生成与校验接口。" data-en="Upstream GDSII-driven reduced-order Drop Recipe Generation (DRG) and physics-surrogate auditing FastAPI service prototype.">上游 GDSII 版图驱动的降阶液滴配方生成（DRG）与物理代理审计 FastAPI 原型，提供可复现的离线配方生成与校验接口。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>GDSII / DRG</span>
+            <span>Docker</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="已完成容器化离线原型与 31 个测试模块验证，当前为纯离线阶段，尚未接入真机标定。" data-en="Containerized offline prototype with 31 test modules verified; experimental calibration pending.">已完成容器化离线原型与 31 个测试模块验证，当前为纯离线阶段，尚未接入真机标定。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20nil-gds-drg-v3">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="NIL 全栈中台" data-en="NIL Platform">NIL 全栈中台</span></span>
+            <span class="repo-slug">DRG_Project_Suite</span>
+          </div>
+          <h5 data-zh="NIL 全栈 DRG 配方计算与工业控制集成套件" data-en="Full-Stack NIL DRG Computation &amp; Industrial Control Suite">NIL 全栈 DRG 配方计算与工业控制集成套件</h5>
+          <p data-zh="面向喷墨纳米压印工程化落地的全栈配方计算与任务编排中台，整合前端交互、异步配方计算队列与设备控制路由。" data-en="Full-stack NIL droplet recipe computation and industrial control integration suite combining web UI, async job queues, and device routing.">面向喷墨纳米压印工程化落地的全栈配方计算与任务编排中台，整合前端交互、异步配方计算队列与设备控制路由。</p>
+          <div class="tags">
+            <span>React</span>
+            <span>Node.js</span>
+            <span>FastAPI / Celery</span>
+            <span>Docker</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="v1.2.1 软件门禁与 Docker 构建全部通过，硬件路由当前运行于仿真模式，待开展真机联调。" data-en="v1.2.1 software gate and Docker builds passing; hardware routing verified in simulation mode pending rig integration.">v1.2.1 软件门禁与 Docker 构建全部通过，硬件路由当前运行于仿真模式，待开展真机联调。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20DRG_Project_Suite">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="NIL 机台 SDK" data-en="NIL Hardware SDK">NIL 机台 SDK</span></span>
+            <span class="repo-slug">inkjet_printing_sdk</span>
+          </div>
+          <h5 data-zh="多子系统合一喷墨机台控制 SDK 与上位机" data-en="Unified Multi-Subsystem Inkjet Hardware Control SDK">多子系统合一喷墨机台控制 SDK 与上位机</h5>
+          <p data-zh="整合工业视觉（MVS）、运动控制（Delta）、喷头驱动（Meteor）与液滴观测（DMT）的统一硬件控制 SDK 与 32 位上位机软件。" data-en="Unified hardware control SDK and 32-bit host software integrating machine vision (MVS), motion control (Delta), printhead electronics (Meteor), and drop observation (DMT).">整合工业视觉（MVS）、运动控制（Delta）、喷头驱动（Meteor）与液滴观测（DMT）的统一硬件控制 SDK 与 32 位上位机软件。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Hardware SDK</span>
+            <span>Motion &amp; Vision</span>
+            <span>Printhead Control</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="482 项离线回归测试通过；真机已完成轴动、首下波形与 OFF 干跑下发，完整运动日程与实喷待验收。" data-en="482 offline regression tests passed; dry-run axis motion and initial waveform dispatch verified on hardware.">482 项离线回归测试通过；真机已完成轴动、首下波形与 OFF 干跑下发，完整运动日程与实喷待验收。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20inkjet_printing_sdk">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge active"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="NIL 波形实证 · 真机活跃" data-en="NIL Waveforms · Active Rig">NIL 波形实证 · 真机活跃</span></span>
+            <span class="repo-slug">xaar-waveform-research</span>
+          </div>
+          <h5 data-zh="Xaar 1003 AMp 波形逆向、微滴控制与实印计量" data-en="Xaar 1003 AMp Waveform Reverse Engineering &amp; Droplet Metrology">Xaar 1003 AMp 波形逆向、微滴控制与实印计量</h5>
+          <p data-zh="面向工业压电喷头的波形逆向与安全外参控滴研究，冲刺 1.0–1.5 pL 极小单滴目标，并配套自动化实印图像计量与实验复算流水线。" data-en="Printhead waveform reverse engineering, safe external-parameter micro-droplet control (targeting 1.0–1.5 pL), and experimental print metrology pipeline.">面向工业压电喷头的波形逆向与安全外参控滴研究，冲刺 1.0–1.5 pL 极小单滴目标，并配套自动化实印图像计量与实验复算流水线。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>Xaar 1003 AMp</span>
+            <span>Droplet Metrology</span>
+            <span>Experimental DOE</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="Round 1–3 实印复算完成，Round 3 已打出 1.947 pL 干净单滴；Round 4 实验方案已冻结待执行。" data-en="Rounds 1–3 experimental re-analysis completed, achieving 1.947 pL clean single droplets in Round 3; Round 4 protocol frozen.">Round 1–3 实印复算完成，Round 3 已打出 1.947 pL 干净单滴；Round 4 实验方案已冻结待执行。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20xaar-waveform-research">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+
+      <h4 class="project-group-title" data-zh="半导体干法刻蚀物理引导 ML（2 个私有仓库）" data-en="Semiconductor Dry Etching Physics-Informed ML (2 Private Repositories)">半导体干法刻蚀物理引导 ML（2 个私有仓库）</h4>
+      <div class="private-grid">
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="半导体刻蚀 I" data-en="Dry Etching I">半导体刻蚀 I</span></span>
+            <span class="repo-slug">Etching_ICPwithRIE</span>
+          </div>
+          <h5 data-zh="ScAlN 压电薄膜 ICP-RIE 小样本物理感知 ML 与主动优化" data-en="Small-Sample Physics-Aware ML for ScAlN ICP-RIE Dry Etching">ScAlN 压电薄膜 ICP-RIE 小样本物理感知 ML 与主动优化</h5>
+          <p data-zh="针对 ScAlN 压电薄膜 ICP-RIE 干法刻蚀小样本数据（N=41），构建融合 0D 等离子体物理特征的机器学习建模与主动优化分析框架。" data-en="Small-sample (N=41) physics-aware ML and active optimization framework incorporating 0D plasma descriptors for ScAlN piezoelectric thin-film ICP-RIE dry etching.">针对 ScAlN 压电薄膜 ICP-RIE 干法刻蚀小样本数据（N=41），构建融合 0D 等离子体物理特征的机器学习建模与主动优化分析框架。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>ICP-RIE</span>
+            <span>0D Plasma Features</span>
+            <span>Small-Sample ML</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="已完成中英文研究报告；0D 等离子体特征显著改善刻蚀侧壁角预测，同时明确了刻蚀速率在严格交叉验证下的外推边界。" data-en="Bilingual research reports completed; 0D plasma features improve etch-angle prediction while quantifying strict-CV limits on etch rate.">已完成中英文研究报告；0D 等离子体特征显著改善刻蚀侧壁角预测，同时明确了刻蚀速率在严格交叉验证下的外推边界。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20Etching_ICPwithRIE">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+
+        <article class="private-card">
+          <div class="project-meta">
+            <span class="private-badge"><span class="lock-icon" aria-hidden="true">Private</span><span data-zh="半导体刻蚀 II" data-en="Dry Etching II">半导体刻蚀 II</span></span>
+            <span class="repo-slug">PhysicsInformedBayesianEtchingRecipe</span>
+          </div>
+          <h5 data-zh="ScAlN 与 Cr 光掩模物理压缩多保真度贝叶斯刻蚀优化" data-en="Physics-Compressed Multi-Fidelity Bayesian Etching Optimization">ScAlN 与 Cr 光掩模物理压缩多保真度贝叶斯刻蚀优化</h5>
+          <p data-zh="结合深核学习多保真度贝叶斯优化（7D DKL-MFBO）与实验机理诊断，面向 ScAlN 与自有 Cr 光掩模（3D）干法刻蚀开展配方优化与物理模型边界检验。" data-en="Physics-compressed multi-fidelity Bayesian optimization (7D DKL-MFBO) and mechanistic diagnostics for ScAlN and in-house Cr photomask (3D) dry-etching recipe design.">结合深核学习多保真度贝叶斯优化（7D DKL-MFBO）与实验机理诊断，面向 ScAlN 与自有 Cr 光掩模（3D）干法刻蚀开展配方优化与物理模型边界检验。</p>
+          <div class="tags">
+            <span>Python</span>
+            <span>DKL-MFBO</span>
+            <span>Bayesian Optimization</span>
+            <span>ScAlN / Cr Etching</span>
+          </div>
+          <p class="private-progress"><strong data-zh="当前进展：" data-en="Progress: ">当前进展：</strong><span data-zh="ScAlN 研究报告完成；Cr 实测定位了机理模型趋势反号与右删失失效问题，转为 RF+Ridge（均 R²=0.504）并规划 12 点物理发现实验。" data-en="ScAlN study complete; Cr diagnostics exposed mechanistic sign-inversion and right-censoring, pivoting to RF+Ridge (mean R²=0.504) and a 12-point physics-discovery DOE.">ScAlN 研究报告完成；Cr 实测定位了机理模型趋势反号与右删失失效问题，转为 RF+Ridge（均 R²=0.504）并规划 12 点物理发现实验。</span></p>
+          <div class="project-actions">
+            <a class="project-link subtle" href="mailto:qig@muse.ai?subject=Inquiry%3A%20PhysicsInformedBayesianEtchingRecipe">
+              <span data-zh="邮件交流此项目" data-en="Email about this project">邮件交流此项目</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
   </section>
 
   <section id="about" class="about section">
     <div class="wrap about-grid">
       <div>
-        <p class="eyebrow">04 / ABOUT &amp; METHODOLOGY</p>
+        <p class="eyebrow">05 / ABOUT &amp; METHODOLOGY</p>
         <h2 data-zh="在学科之间，寻找可验证的连接。" data-en="Finding verifiable connections across disciplines.">在学科之间，寻找可验证的连接。</h2>
         <p class="about-description" data-zh="我在南方科技大学攻读电子信息博士，具有统计与计算金融背景。我做过实验设备软件、微流控实验平台、家庭健康产品和血液透析管理系统，承担过算法开发、系统集成和软件交付。" data-en="I am a doctoral student in Electronic Information at SUSTech with a background in statistics and computational finance. My work spans lab equipment software, microfluidic platforms, home health products, and hemodialysis management, with responsibilities in algorithm development, systems integration, and software delivery.">我在南方科技大学攻读电子信息博士，具有统计与计算金融背景。我做过实验设备软件、微流控实验平台、家庭健康产品和血液透析管理系统，承担过算法开发、系统集成和软件交付。</p>
         <div class="principles-grid">

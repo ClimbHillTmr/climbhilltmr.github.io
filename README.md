@@ -1,6 +1,6 @@
 <div align="center">
 
-# <img src="docs/brand-mark.png" width="28" alt=""> Qi Guo
+# <img src="docs/brand-mark.png" width="30" alt=""> Qi Guo
 
 **Machine Learning for Physical & Clinical Systems · 让 AI 走进真实的物理世界**
 
@@ -8,7 +8,8 @@
 
 [![Academic Homepage](https://img.shields.io/badge/Academic_Homepage-climbhilltmr.github.io-205b6d?style=flat-square)](https://climbhilltmr.github.io/)
 [![Publications](https://img.shields.io/badge/Publications-Selected_Papers_&_BibTeX-3e6965?style=flat-square)](https://climbhilltmr.github.io/#publications)
-[Project Experience · 项目经历](https://climbhilltmr.github.io/#experience) · [Open-Source Tools & Libraries · 开源工具与库](https://climbhilltmr.github.io/#projects)
+[![Projects](https://img.shields.io/badge/Projects-Open_Source_&_Private_R&D-506872?style=flat-square)](https://climbhilltmr.github.io/#projects)
+[![Email](https://img.shields.io/badge/Email-qig@muse.ai-765e4c?style=flat-square)](mailto:qig@muse.ai)
 
 </div>
 
@@ -19,18 +20,34 @@
 | Domain | Focus |
 | :--- | :--- |
 | **◎ Intelligent Sensing** | Temperature-modulated MEMS gas sensor arrays, physics-informed deep learning, and long-term drift recovery.<br>*气体传感阵列、温度调制、物理引导深度学习与长期漂移恢复* |
-| **▧ Semiconductor Modeling** | Physical modeling, numerical computing, and statistical analysis.<br>*物理建模、数值计算与统计分析* |
-| **⌁ Clinical Machine Learning** | Longitudinal modeling of hemodialysis instability under strict temporal causality and multicenter validation.<br>*血液透析血流动力学不稳定性纵向建模、时间因果边界与多中心外部验证* |
-| **⠿ Microfluidic Systems** | Droplet computer vision (YOLO / SAM), morphological metrology, and collision-free path planning.<br>*数字微流控液滴视觉检测、形态分割与防冲突路径规划系统* |
+| **▧ Semiconductors & Physical Modeling** | Physical modeling, numerical computing, and statistical methods to study semiconductor manufacturing—spanning inkjet UV-NIL (thin-film lubrication PDEs, layout-driven drop recipe generation, printhead waveform droplet control) and physics-informed Bayesian optimization for dry etching.<br>*半导体工艺与物理建模：研究如何用物理建模、数值计算与统计方法分析半导体制造过程，聚焦喷墨 UV-NIL（薄膜润滑建模、版图驱动液滴配方生成 DRG、压电喷头微滴控制）与干法刻蚀物理引导优化。* |
+| **⌁ Clinical Machine Learning** | Longitudinal modeling of hemodialysis instability under strict temporal causality, PROBAST+AI auditability, and multicenter validation.<br>*血液透析血流动力学不稳定性纵向建模、时间因果边界、PROBAST+AI 溯源审计与多中心外部验证* |
+| **⠿ Microfluidic & Research Systems** | Droplet computer vision (YOLO / SAM), morphological metrology, collision-free path planning, and verifiable research software.<br>*数字微流控液滴视觉检测、形态分割、防冲突路径规划与可验证科研软件系统* |
 
 ### Open-Source Tools & Libraries · 开源工具与库
 
-- **[rig-gateway](https://github.com/ClimbHillTmr/rig-gateway)** — Self-hosted MCP gateway for remote research workstations with tiered capabilities and auditable workflows.
-- **[climbhilltmr.github.io](https://climbhilltmr.github.io/)** — Bilingual academic homepage featuring publications, one-click BibTeX citations, and research system overviews.
+- **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale (Codex & Claude Code) with one-click setup, Tier 1–3 permissions (read-only default), session-aware health diagnostics, and a native operator panel.
+- **[Medical Research Harness](https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST)** (`v0.2.0`) — Zero-dependency Python 3.10+ CLI toolkit (`mrh`) and coding-agent skill for PROBAST / PROBAST+AI protocol locking, cohort/fold leakage auditing, fit reconciliation, static code inspection, and JATS XML evidence indexing.
+- **[dot-hermes-control](https://github.com/ClimbHillTmr/dot-hermes-control)** — Agent skill and bridge interface specification for auditable remote task orchestration with Hermes via authorized server task environments.
 
-### Toolkit · 工具与方法
+### Private / 私有研发项目 · Inkjet UV-NIL & Semiconductor Etching
 
-`Python` · `PyTorch` · `LightGBM` · `SciPy / NumPy` · `Monte Carlo Simulation` · `OpenCV / YOLO / SAM` · `FastAPI` · `Model Context Protocol (MCP)`
+> Currently **private** repositories (no public URLs). For collaboration or technical discussion, email **[qig@muse.ai](mailto:qig@muse.ai?subject=Technical%20Inquiry%20-%20NIL%20%2F%20Semiconductor%20R%26D)**.
+
+- **Inkjet UV-NIL Full-Stack (6 Private Repos)**: `NIL-Fixed-Grid-Process-Optimization` (thin-film lubrication PDE solver & fixed-grid discrete recipe optimization), `NIL-Synth` (LithoBench computational geometry transfer), `nil-gds-drg-v3` (GDSII-driven DRG & surrogate auditing FastAPI prototype), `DRG_Project_Suite` (React + Node + FastAPI/Celery full-stack suite), `inkjet_printing_sdk` (unified hardware control SDK), and `xaar-waveform-research` (Xaar 1003 AMp waveform reverse engineering & `1.947 pL` experimental single-droplet metrology).
+- **Semiconductor Dry Etching (2 Private Repos)**: `Etching_ICPwithRIE` (ScAlN ICP-RIE small-sample physics-aware ML) and `PhysicsInformedBayesianEtchingRecipe` (ScAlN 7D DKL-MFBO & Cr photomask 3D multi-fidelity Bayesian optimization).
+
+### Local Preview & Verification · 本地预览与校验
+
+This repository serves the static bilingual homepage directly from [`docs/`](docs/) on GitHub Pages.
+
+```bash
+# Syntax-check client scripts
+node --check docs/app.js && node --check docs/citations.js
+
+# Preview locally
+python3 -m http.server 8000 --directory docs
+```
 
 ---
 
