@@ -76,29 +76,56 @@
         note: 'Protocol note: Evaluates statistical predictive information; physiological memory or causal effects are not inferred.'
       }
     },
+    inkwave: {
+      eyebrow: 'CLEAN-ROOM OPEN SOURCE · PIEZO INKJET WORKBENCH',
+      zh: {
+        title: 'InkWave（压电喷墨波形工作台）',
+        paragraphs: [
+          '定位“压电喷墨界的 WaveDrom”的 Clean-Room 开源交互式波形工作台（v0.2.0），面向纳米压印、印刷电子、生物打印与教学场景，提供零后端在线浏览器应用与零 DOM TypeScript 内核。'
+        ],
+        bullets: [
+          '双范式与双向联动编辑：同轴支持连续梯形波（pwl + GL0..GLk 灰阶叠图）与通用共享壁差分（shared-wall），结合 CodeMirror 6 JSON5 源码与画布直接拖拽编辑。',
+          '双精度物理仿真与实验拟合：内置 Bogy–Talke (1984) 1D 声学反射与 Helmholtz LEM (RK4) 引擎，支持 Web Worker 1D/2D 扫参热图与客户端示波器 CSV 参数拟合。',
+          'DRC 规则检查与出版级矢量导出：检查电压限幅、压摆率、回零、并发跳变与分相 f_max；通过 @inkwave/cli 零浏览器依赖导出 SVG、300/600 DPI PNG、PDF、SPICE PWL、AWG 及 Python 脚本。'
+        ],
+        note: 'Clean-Room 与安全边界：MIT 开源许可，仅实现公开教科书范式，不含任何厂商私有协议或实验参数；在线工作台部署于 climbhilltmr.github.io/inkwave/。'
+      },
+      en: {
+        title: 'InkWave (Piezo Inkjet Waveform Workbench)',
+        paragraphs: [
+          'A clean-room open-source "WaveDrom for Piezo Inkjet" workbench (v0.2.0) built for academic research, NIL pre-lab simulation, and publication figure authoring—running completely client-side on GitHub Pages with a zero-DOM TypeScript core.'
+        ],
+        bullets: [
+          'Dual paradigms & bidirectional editing: Unifies continuous PWL trapezoids (with GL0..GLk grayscale overlay) and generic shared-wall differential waveforms across a comment-preserving JSON5 editor and draggable canvas.',
+          'Dual float64 physics & calibration: Simulates Bogy–Talke (1984) 1D acoustic reflections and Helmholtz LEM (RK4), paired with Web Worker 1D/2D sweep heatmaps and client-side scope CSV calibration.',
+          'DRC linter & open publication exports: Checks voltage/slew limits, return-to-baseline, concurrent edges, and f_max; exports watermark-free SVG, 300/600 DPI PNG, vector PDF, SPICE PWL, AWG, and Python scripts via @inkwave/cli.'
+        ],
+        note: 'Clean-room & safety notice: MIT licensed, implementing generic textbook physical paradigms with zero proprietary vendor protocols; live demo at climbhilltmr.github.io/inkwave/.'
+      }
+    },
     windowsRig: {
       eyebrow: 'SELF-HOSTED MCP · WINDOWS TEST RIGS',
       zh: {
         title: 'windows-rig-mcp',
         paragraphs: [
-          '面向 Windows 测试真机与实验室设备的自托管 Model Context Protocol (MCP) 网关，让 Codex 或 Claude Code 通过 Tailscale 私网安全查看真机状态、进程与文件。'
+          '面向 Windows 测试真机与实验室设备的自托管 Model Context Protocol (MCP) 网关，让 Codex 或 Claude Code 通过 Tailscale 或局域网/VPN 私网安全查看真机状态、进程与文件。'
         ],
         bullets: [
-          '一键私网接入：提供 Setup-Host.cmd 与 Setup-Client.cmd 双击入口，自动完成环境准备、服务注册与连接验收。',
-          '三级权限与默认只读：默认以 Tier 1 只读模式启动（6 个只读工具）；Tier 2（13 个工具）与 Tier 3（16 个工具）按需显式授权。',
-          '会话感知与真机面板：host_status 报告会话 ID、交互桌面可见性、运行清单（PID/端口/模式）与打印机状态，并附带真机操作面板。'
+          '一键部署与连接码接入：提供 Setup-Host.cmd、Setup-Client.cmd 与 Doctor.cmd 分层诊断，支持一行 rig1: 连接码或 rig-connection.json 快速配对，并支持 -NoTailscale 局域网/VPN 部署。',
+          '三级权限与分离沙箱策略：默认以 Tier 1 只读模式启动（6 个只读工具）；Tier 2/3 需显式指定独立 -SandboxRoot，不将部署目录默认设为沙箱，Tier 3 需额外 -AllowTier3 授权。',
+          '统一任务与无损回滚升级：围绕 deployment.json 与单一 rig-gateway 任务构建，支持带备份与失败自动回滚的就地升级，以及显示版本、会话身份和运行清单的真机操作面板。'
         ],
         note: 'MIT 开源许可，提供带 SHA-256 校验摘要的 Windows 发布包（GitHub Releases）。'
       },
       en: {
         title: 'windows-rig-mcp',
         paragraphs: [
-          'A self-hosted Model Context Protocol (MCP) server for Windows test rigs and laboratory hosts, connecting Codex or Claude Code over Tailscale to inspect host status, processes, and files.'
+          'A self-hosted Model Context Protocol (MCP) server for Windows test rigs and laboratory hosts, connecting Codex or Claude Code over Tailscale or LAN/VPN to inspect host status, processes, and files.'
         ],
         bullets: [
-          'One-click Tailscale setup: Double-click Setup-Host.cmd and Setup-Client.cmd to provision the host service, export connection records, and verify client connectivity.',
-          'Tiered permissions (read-only default): Launches in Tier 1 read-only mode (6 tools), with explicit opt-in for Tier 2 (13 tools) and Tier 3 (16 tools).',
-          'Session-aware diagnostics & operator panel: Reports interactive session visibility, runtime manifest (PID/port/mode), and health diagnostics alongside a native Windows control panel.'
+          'One-click setup & rig1: connect codes: Setup-Host.cmd, Setup-Client.cmd, and Doctor.cmd layered diagnostics support one-line rig1: connect codes, rig-connection.json, and -NoTailscale LAN/VPN binding.',
+          'Tiered permissions & separated sandbox policy: Launches in Tier 1 read-only mode (6 tools); Tier 2/3 require explicit -SandboxRoot separation (plus -AllowTier3 for command execution and keyboard input).',
+          'Unified task & rollback-safe upgrades: Managed via deployment.json and a single rig-gateway scheduled task with automatic backup/rollback on upgrade failures, runtime manifests, and a native operator panel.'
         ],
         note: 'MIT licensed with signed SHA-256 Windows release bundles on GitHub Releases.'
       }

@@ -109,10 +109,10 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://climbhilltmr.github.io/">
   <link rel="icon" type="image/png" href="brand-mark.png">
-  <link rel="stylesheet" href="styles.css?v=shoreline-3">
+  <link rel="stylesheet" href="styles.css?v=shoreline-4">
   <script src="citations.js" defer></script>
-  <script src="app.js?v=2026-12" defer></script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Qi Guo","url":"https://climbhilltmr.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":"Southern University of Science and Technology"},"sameAs":["https://github.com/ClimbHillTmr"],"knowsAbout":["Machine Learning","Gas Sensing","Nanoimprint Lithography","Semiconductor Process Modeling","Dry Etching Optimization","Clinical Data Science","PROBAST+AI","Digital Microfluidics","Model Context Protocol"]}</script>
+  <script src="app.js?v=2026-12-07" defer></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Qi Guo","url":"https://climbhilltmr.github.io/","affiliation":{"@type":"CollegeOrUniversity","name":"Southern University of Science and Technology"},"sameAs":["https://github.com/ClimbHillTmr"],"knowsAbout":["Machine Learning","Gas Sensing","Piezo Inkjet Waveform Modeling","Nanoimprint Lithography","Semiconductor Process Modeling","Dry Etching Optimization","Clinical Data Science","PROBAST+AI","Digital Microfluidics","Model Context Protocol"]}</script>
 </head>
 <body>
 <a class="skip" href="#main" data-zh="跳至主要内容" data-en="Skip to main content">跳至主要内容</a>
@@ -605,6 +605,59 @@
     </div>
     <div class="project-grid">
       <article class="project">
+        <div class="project-visual inkwave" aria-hidden="true">
+          <div class="visual-top-row">
+            <span class="terminal-label">ClimbHillTmr / inkwave · v0.2.0</span>
+            <span class="visual-pill">LIVE WORKBENCH</span>
+          </div>
+          <svg class="inkwave-svg" viewBox="0 0 360 76" role="presentation">
+            <line class="wave-grid" x1="8" y1="22" x2="352" y2="22"/>
+            <line class="wave-grid" x1="8" y1="48" x2="352" y2="48"/>
+            <line class="wave-grid" x1="8" y1="68" x2="352" y2="68"/>
+            <path class="wave-acoustic" d="M12 48 L56 48 C72 48 80 30 96 29 C112 28 124 62 142 61 C158 60 172 34 190 36 C206 38 220 57 238 56 C256 55 268 41 286 43 C304 45 318 51 350 48"/>
+            <path class="wave-drive" d="M12 48 L48 48 L68 18 L124 18 L148 66 L196 66 L216 48 L244 48 L260 28 L294 28 L310 48 L350 48"/>
+            <circle class="wave-node" cx="68" cy="18" r="2.7"/>
+            <circle class="wave-node" cx="124" cy="18" r="2.7"/>
+            <circle class="wave-node" cx="148" cy="66" r="2.7"/>
+            <circle class="wave-node" cx="196" cy="66" r="2.7"/>
+            <circle class="wave-node" cx="260" cy="28" r="2.7"/>
+            <circle class="wave-node" cx="294" cy="28" r="2.7"/>
+            <text class="wave-tag" x="12" y="13">V(t) PWL</text>
+            <text class="wave-tag" x="258" y="70">p(t) 1D ACOUSTIC</text>
+          </svg>
+          <span class="visual-detail">JSON5 ↔ CANVAS · BOGY–TALKE 1D / LEM · DRC · SVG / PDF / SPICE</span>
+        </div>
+        <div class="project-copy">
+          <div class="project-meta">
+            <span class="project-status" data-zh="v0.2.0 · 在线工作台 · MIT" data-en="v0.2.0 · Live Demo · MIT">v0.2.0 · 在线工作台 · MIT</span>
+            <span class="repo-slug">ClimbHillTmr/inkwave</span>
+          </div>
+          <h3 data-zh="InkWave（压电喷墨波形工作台）" data-en="InkWave (Piezo Inkjet Waveform Workbench)">InkWave（压电喷墨波形工作台）</h3>
+          <p data-zh="Clean-Room 开源“压电喷墨界 WaveDrom”交互工作台：支持连续梯形波（pwl）与通用共享壁差分（shared-wall）的 JSON5 与画布双向拖拽编辑，集成 Bogy–Talke 1D 声学 / Helmholtz LEM 双引擎仿真、DRC 设计规则检查、Web Worker 扫参拟合及无水印 SVG/PDF/PNG/SPICE/AWG 矢量导出（@inkwave/core、@inkwave/cli）。" data-en="Clean-room open-source &quot;WaveDrom for Piezo Inkjet&quot; workbench supporting continuous PWL trapezoids and generic shared-wall differential waveforms with bidirectional JSON5 &amp; canvas editing, dual Bogy–Talke 1D / Helmholtz LEM physics engines, DRC linter, Web Worker sweeps/CSV calibration, and watermark-free SVG/PDF/PNG/SPICE/AWG exports (@inkwave/core, @inkwave/cli).">Clean-Room 开源“压电喷墨界 WaveDrom”交互工作台：支持连续梯形波（pwl）与通用共享壁差分（shared-wall）的 JSON5 与画布双向拖拽编辑，集成 Bogy–Talke 1D 声学 / Helmholtz LEM 双引擎仿真、DRC 设计规则检查、Web Worker 扫参拟合及无水印 SVG/PDF/PNG/SPICE/AWG 矢量导出（@inkwave/core、@inkwave/cli）。</p>
+          <div class="tags">
+            <span>TypeScript</span>
+            <span>1D Acoustics / LEM</span>
+            <span>DRC Linter</span>
+            <span>Zero-DOM SVG / CLI</span>
+          </div>
+          <div class="project-actions project-actions-row">
+            <a class="project-link" href="https://climbhilltmr.github.io/inkwave/" target="_blank" rel="noopener noreferrer">
+              <span data-zh="打开在线工作台" data-en="Live workbench">打开在线工作台</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="project-link subtle" href="https://github.com/ClimbHillTmr/inkwave" target="_blank" rel="noopener noreferrer">
+              <span data-zh="GitHub 仓库" data-en="GitHub repo">GitHub 仓库</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <button type="button" class="project-link subtle" data-project="inkwave">
+              <span data-zh="核心架构" data-en="Architecture">核心架构</span>
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="project">
         <div class="project-visual gateway" aria-hidden="true">
           <div class="visual-top-row">
             <span class="terminal-label">ClimbHillTmr / windows-rig-mcp</span>
@@ -613,7 +666,7 @@
           <div class="gateway-flow">
             <span>CODEX / CLAUDE</span><i>↔</i><span>TAILSCALE MCP</span><i>↔</i><span>WIN RIG</span>
           </div>
-          <span class="visual-detail">ONE-CLICK HOST SETUP · OPERATOR PANEL · RUNTIME MANIFEST</span>
+          <span class="visual-detail">RIG1 CONNECT CODE · DOCTOR.CMD · ROLLBACK UPGRADE · PANEL</span>
         </div>
         <div class="project-copy">
           <div class="project-meta">
@@ -621,7 +674,7 @@
             <span class="repo-slug">ClimbHillTmr/windows-rig-mcp</span>
           </div>
           <h3>windows-rig-mcp</h3>
-          <p data-zh="面向 Windows 测试真机与实验设备的自托管 MCP 服务。通过 Tailscale 私网一键接入 Codex 或 Claude Code，默认以 Tier 1 只读启动，内置三级权限体系、会话感知健康诊断、运行清单与桌面操作面板。" data-en="Self-hosted MCP server for Windows test rigs over Tailscale. Connects Codex or Claude Code via one-click host/client setup with a read-only Tier 1 default, Tier 1–3 permissions, session-aware health diagnostics, runtime manifests, and an operator panel.">面向 Windows 测试真机与实验设备的自托管 MCP 服务。通过 Tailscale 私网一键接入 Codex 或 Claude Code，默认以 Tier 1 只读启动，内置三级权限体系、会话感知健康诊断、运行清单与桌面操作面板。</p>
+          <p data-zh="面向 Windows 测试真机与实验设备的自托管 MCP 服务。通过 Tailscale 或局域网/VPN（-NoTailscale）私网一键接入 Codex 或 Claude Code，提供 rig1: 连接码与 Doctor.cmd 分层诊断、默认 Tier 1 只读与显式分离沙箱策略、支持备份回滚的就地升级及桌面操作面板。" data-en="Self-hosted MCP server for Windows test rigs over Tailscale or LAN/VPN (-NoTailscale). Connects Codex or Claude Code via one-click setup and rig1: connect codes, layered Doctor.cmd diagnostics, read-only Tier 1 default with separated sandbox policy, rollback-safe in-place upgrades, and a native operator panel.">面向 Windows 测试真机与实验设备的自托管 MCP 服务。通过 Tailscale 或局域网/VPN（-NoTailscale）私网一键接入 Codex 或 Claude Code，提供 rig1: 连接码与 Doctor.cmd 分层诊断、默认 Tier 1 只读与显式分离沙箱策略、支持备份回滚的就地升级及桌面操作面板。</p>
           <div class="tags">
             <span>Python</span>
             <span>MCP</span>
@@ -682,14 +735,14 @@
         </div>
       </article>
 
-      <article class="project project-wide">
+      <article class="project">
         <div class="project-visual hermes" aria-hidden="true">
           <div class="visual-top-row">
             <span class="terminal-label">ClimbHillTmr / dot-hermes-control</span>
             <span class="visual-pill">AGENT SKILL · SPEC</span>
           </div>
           <div class="gateway-flow">
-            <span>DOT</span><i>↔</i><span>AUTHORIZED BRIDGE</span><i>↔</i><span>HERMES</span>
+            <span>DOT</span><i>↔</i><span>AUTH BRIDGE</span><i>↔</i><span>HERMES</span>
           </div>
           <span class="visual-detail">STABLE REQUEST IDS · COMMIT INTENT · ARTIFACT VERIFICATION</span>
         </div>

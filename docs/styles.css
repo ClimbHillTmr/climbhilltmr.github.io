@@ -79,6 +79,12 @@
   --hermes-node-border: #c5b8a7;
   --hermes-arrow: #7b6a58;
 
+  --inkwave-bg: #dcebf0;
+  --inkwave-ink: #1e4f60;
+  --inkwave-grid: rgba(32, 91, 109, 0.14);
+  --inkwave-drive: #205b6d;
+  --inkwave-acoustic: #a28469;
+
   /* Typography & Layout */
   --serif: 'Noto Serif SC', Georgia, 'Songti SC', serif;
   --sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
@@ -162,6 +168,12 @@
     --hermes-node-bg: #32444d;
     --hermes-node-border: #667375;
     --hermes-arrow: #bfa992;
+
+    --inkwave-bg: #173642;
+    --inkwave-ink: #b9e0df;
+    --inkwave-grid: rgba(139, 202, 200, 0.15);
+    --inkwave-drive: #8bcac8;
+    --inkwave-acoustic: #d6b59a;
   }
 }
 
@@ -239,6 +251,12 @@
   --hermes-node-bg: #32444d;
   --hermes-node-border: #667375;
   --hermes-arrow: #bfa992;
+
+  --inkwave-bg: #173642;
+  --inkwave-ink: #b9e0df;
+  --inkwave-grid: rgba(139, 202, 200, 0.15);
+  --inkwave-drive: #8bcac8;
+  --inkwave-acoustic: #d6b59a;
 }
 
 :root:has(> head > meta[name="color-scheme"][content="light"]),
@@ -1514,6 +1532,51 @@ nav a.active::after {
 .hermes {
   background: var(--hermes-bg);
   color: var(--hermes-ink);
+}
+
+.inkwave {
+  background: var(--inkwave-bg);
+  color: var(--inkwave-ink);
+}
+
+.inkwave-svg {
+  display: block;
+  width: 100%;
+  height: 84px;
+  margin-top: 14px;
+}
+
+.inkwave-svg .wave-grid {
+  stroke: var(--inkwave-grid);
+  stroke-width: 1;
+}
+
+.inkwave-svg .wave-drive {
+  stroke: var(--inkwave-drive);
+  stroke-width: 2.2;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.inkwave-svg .wave-acoustic {
+  stroke: var(--inkwave-acoustic);
+  stroke-width: 1.6;
+  fill: none;
+  stroke-dasharray: 4 3.5;
+  stroke-linecap: round;
+}
+
+.inkwave-svg .wave-node {
+  fill: var(--inkwave-drive);
+}
+
+.inkwave-svg .wave-tag {
+  fill: currentColor;
+  font-family: var(--mono);
+  font-size: 8.5px;
+  opacity: 0.78;
+  letter-spacing: 0.08em;
 }
 
 .gateway-flow {

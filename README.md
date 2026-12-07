@@ -26,7 +26,8 @@
 
 ### Open-Source Tools & Libraries · 开源工具与库
 
-- **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale (Codex & Claude Code) with one-click setup, Tier 1–3 permissions (read-only default), session-aware health diagnostics, and a native operator panel.
+- **[InkWave](https://github.com/ClimbHillTmr/inkwave)** (`v0.2.0` · [Live Workbench](https://climbhilltmr.github.io/inkwave/)) — Clean-room open-source piezo inkjet waveform workbench ("WaveDrom for Piezo Inkjet"): bidirectional JSON5 & draggable canvas editing, dual Bogy–Talke 1D / Helmholtz LEM physics engines, DRC linter, Web Worker sweep/CSV calibration, and watermark-free SVG/PDF/PNG/SPICE/AWG exports (`@inkwave/core`, `@inkwave/cli`).
+- **[windows-rig-mcp](https://github.com/ClimbHillTmr/windows-rig-mcp)** — Self-hosted MCP server for Windows test rigs over Tailscale or LAN/VPN (`-NoTailscale`), featuring one-click setup with `rig1:` connect codes, Tier 1–3 permissions (read-only default, separated `-SandboxRoot`), `Doctor.cmd` diagnostics, rollback-safe upgrades, and a native operator panel.
 - **[Medical Research Harness](https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST)** (`v0.2.0`) — Zero-dependency Python 3.10+ CLI toolkit (`mrh`) and coding-agent skill for PROBAST / PROBAST+AI protocol locking, cohort/fold leakage auditing, fit reconciliation, static code inspection, and JATS XML evidence indexing.
 - **[dot-hermes-control](https://github.com/ClimbHillTmr/dot-hermes-control)** — Agent skill and bridge interface specification for auditable remote task orchestration with Hermes via authorized server task environments.
 
