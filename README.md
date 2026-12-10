@@ -21,8 +21,8 @@
 | :--- | :--- |
 | **◎ Intelligent Sensing** | Temperature-modulated MEMS gas sensor arrays, physics-informed deep learning, and long-term drift recovery.<br>*气体传感阵列、温度调制、物理引导深度学习与长期漂移恢复* |
 | **▧ Semiconductors & Physical Modeling** | Physical modeling, numerical computing, and statistics for semiconductor manufacturing.<br>*面向半导体制造的物理建模、数值计算与统计研究* |
-| **⌁ Clinical Machine Learning** | Clinical prediction and model validation in hemodialysis.<br>*血液透析中的临床预测与模型验证* |
-| **⠿ Microfluidic & Research Systems** | Laboratory automation and research software for microfluidics.<br>*面向微流控实验的自动化与科研软件* |
+| **⌁ Clinical Machine Learning** | Longitudinal modeling of hemodialysis instability under strict temporal causality, PROBAST+AI auditability, and multicenter validation.<br>*血液透析血流动力学不稳定性纵向建模、时间因果边界、PROBAST+AI 溯源审计与多中心外部验证* |
+| **⠿ Microfluidic & Research Systems** | Droplet computer vision (YOLO / SAM), morphological metrology, collision-free path planning, and verifiable research software.<br>*数字微流控液滴视觉检测、形态分割、防冲突路径规划与可验证科研软件系统* |
 
 ### Open-Source Tools & Libraries · 开源工具与库
 

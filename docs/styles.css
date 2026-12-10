@@ -1395,6 +1395,15 @@ nav a.active::after {
   white-space: nowrap;
 }
 
+.cv-project p {
+  font-size: 13.5px;
+  margin-bottom: 0;
+}
+
+.cv-project .project-actions {
+  margin-top: 18px;
+}
+
 .project-mask {
   display: inline-block;
   width: 4.75em;
