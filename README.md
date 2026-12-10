@@ -8,7 +8,7 @@
 
 [![Academic Homepage](https://img.shields.io/badge/Academic_Homepage-climbhilltmr.github.io-205b6d?style=flat-square)](https://climbhilltmr.github.io/)
 [![Publications](https://img.shields.io/badge/Publications-Selected_Papers_&_BibTeX-3e6965?style=flat-square)](https://climbhilltmr.github.io/#publications)
-[![Projects](https://img.shields.io/badge/Projects-Experience-506872?style=flat-square)](https://climbhilltmr.github.io/#experience)
+[![Projects](https://img.shields.io/badge/Projects-Open_Source_&_Private_R&D-506872?style=flat-square)](https://climbhilltmr.github.io/#projects)
 [![Email](https://img.shields.io/badge/Email-qig@muse.ai-765e4c?style=flat-square)](mailto:qig@muse.ai)
 
 </div>
@@ -20,7 +20,7 @@
 | Domain | Focus |
 | :--- | :--- |
 | **◎ Intelligent Sensing** | Temperature-modulated MEMS gas sensor arrays, physics-informed deep learning, and long-term drift recovery.<br>*气体传感阵列、温度调制、物理引导深度学习与长期漂移恢复* |
-| **▧ Semiconductors & Physical Modeling** | Physical modeling, numerical computing, and statistics for semiconductor manufacturing.<br>*面向半导体制造的物理建模、数值计算与统计研究* |
+| **▧ Semiconductors & Physical Modeling** | Physical modeling, numerical computing, and statistical methods to study semiconductor manufacturing, spanning inkjet UV-NIL (<img src="docs/project-mask.png" width="190" height="14" alt="已隐去 / Redacted">) and physics-informed Bayesian optimization for dry etching.<br>*半导体工艺与物理建模：研究如何用物理建模、数值计算与统计方法分析半导体制造过程，聚焦喷墨 UV-NIL（<img src="docs/project-mask.png" width="165" height="14" alt="已隐去 / Redacted">）与干法刻蚀物理引导优化。* |
 | **⌁ Clinical Machine Learning** | Longitudinal modeling of hemodialysis instability under strict temporal causality, PROBAST+AI auditability, and multicenter validation.<br>*血液透析血流动力学不稳定性纵向建模、时间因果边界、PROBAST+AI 溯源审计与多中心外部验证* |
 | **⠿ Microfluidic & Research Systems** | Droplet computer vision (YOLO / SAM), morphological metrology, collision-free path planning, and verifiable research software.<br>*数字微流控液滴视觉检测、形态分割、防冲突路径规划与可验证科研软件系统* |
 
@@ -31,20 +31,12 @@
 - **[Medical Research Harness](https://github.com/ClimbHillTmr/Helper_for_Assessing_Risk_of_Bias_PROBAST)** (`v0.2.0`) — Zero-dependency Python 3.10+ CLI toolkit (`mrh`) and coding-agent skill for PROBAST / PROBAST+AI protocol locking, cohort/fold leakage auditing, fit reconciliation, static code inspection, and JATS XML evidence indexing.
 - **[dot-hermes-control](https://github.com/ClimbHillTmr/dot-hermes-control)** — Agent skill and bridge interface specification for auditable remote task orchestration with Hermes via authorized server task environments.
 
-### 私有研发项目 · Private R&D
+### Private / 私有研发项目 · Inkjet UV-NIL & Semiconductor Etching
 
-| 项目 / Project | 概述 / Summary |
-| :--- | :--- |
-| 物理建模 / Physical Modeling <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 版图分析 / Layout Analysis <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 工艺计算 / Process Computing <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 工艺软件 / Process Software <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 设备控制 / Equipment Control <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 实验测量 / Experimental Measurement <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 刻蚀建模 / Etching Modeling <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
-| 刻蚀优化 / Etching Optimization <img src="docs/project-mask.png" width="64" height="12" alt="已隐去 / Redacted"> | <img src="docs/project-mask.png" width="152" height="12" alt="概述已隐去 / Summary redacted"> |
+> Currently **private** repositories (no public URLs). For collaboration or technical discussion, email **[qig@muse.ai](mailto:qig@muse.ai?subject=Technical%20Inquiry%20-%20NIL%20%2F%20Semiconductor%20R%26D)**.
 
-技术交流 / Research inquiries · [qig@muse.ai](mailto:qig@muse.ai)
+- **Inkjet UV-NIL Full-Stack (6 Private Repos)**: <img src="docs/project-mask.png" width="118" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="145" height="14" alt="项目概述已隐去 / Project summary redacted">), <img src="docs/project-mask.png" width="58" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="146" height="14" alt="项目概述已隐去 / Project summary redacted">), <img src="docs/project-mask.png" width="80" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="158" height="14" alt="项目概述已隐去 / Project summary redacted">), <img src="docs/project-mask.png" width="103" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="133" height="14" alt="项目概述已隐去 / Project summary redacted">), <img src="docs/project-mask.png" width="105" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="134" height="14" alt="项目概述已隐去 / Project summary redacted">), <img src="docs/project-mask.png" width="110" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="150" height="14" alt="项目概述已隐去 / Project summary redacted">).
+- **Semiconductor Dry Etching (2 Private Repos)**: <img src="docs/project-mask.png" width="102" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="148" height="14" alt="项目概述已隐去 / Project summary redacted">) and <img src="docs/project-mask.png" width="130" height="14" alt="仓库名称已隐去 / Repository name redacted"> (<img src="docs/project-mask.png" width="150" height="14" alt="项目概述已隐去 / Project summary redacted">).
 
 ### Local Preview & Verification · 本地预览与校验
 
