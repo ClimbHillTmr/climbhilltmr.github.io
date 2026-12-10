@@ -1395,13 +1395,30 @@ nav a.active::after {
   white-space: nowrap;
 }
 
-.cv-project p {
-  font-size: 13.5px;
-  margin-bottom: 0;
+.project-mask {
+  display: inline-block;
+  width: 4.75em;
+  height: 0.72em;
+  vertical-align: 0.02em;
+  border-radius: 0.25em;
+  background: var(--surface-subtle) url("project-mask.png") center / 100% 100% no-repeat;
+  box-shadow: inset 0 0 0 1px var(--line);
 }
 
-.cv-project .project-actions {
-  margin-top: 18px;
+.project-summary-mask {
+  display: grid;
+  gap: 0.4rem;
+  max-width: 24rem;
+  margin-top: 0.35rem;
+}
+
+.project-summary-mask .project-mask {
+  width: 88%;
+  height: 0.56rem;
+}
+
+.project-summary-mask .project-mask + .project-mask {
+  width: 60%;
 }
 
 .project-grid {
